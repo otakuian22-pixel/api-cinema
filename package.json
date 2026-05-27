@@ -1,0 +1,16 @@
+{
+  "name": "cinestream-api",
+  "version": "1.0.0",
+  "description": "API de gerenciamento de filmes, usuários e favoritos",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "node api.js"
+  },
+  "keywords": ["api", "cinema", "express"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
